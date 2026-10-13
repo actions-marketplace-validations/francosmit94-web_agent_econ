@@ -94,10 +94,13 @@ The summary names the checks that blocked the job, and the `gate` and `blocking`
 
 ## CLI
 
+Run the script from a checkout of this repository:
+
 ```bash
-npx x402-preflight --url https://api.example.com/v1/weather
-X402_PAYER_PRIVATE_KEY=0x... npx x402-preflight --url https://api.example.com/v1/weather --mode paid
+node x402-preflight.mjs --url https://api.example.com/v1/weather
 ```
+
+Do not run `npx x402-preflight`. That npm package name belongs to an unrelated project and is not this tool. Paid mode needs a payer key: supply it as a CI secret through the Action inputs, never on a command line.
 
 ## Privacy
 
